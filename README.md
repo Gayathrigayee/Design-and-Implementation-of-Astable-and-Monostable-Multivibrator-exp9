@@ -196,5 +196,3 @@ RB ≈ 3.63 KΩ
 ## Result
 Thus the Astable and Monostable multivibrator is designed and tested using 555 timer IC
 
- 
-
